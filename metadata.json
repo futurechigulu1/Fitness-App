@@ -1,0 +1,7 @@
+{
+  "name": "FitStream Pro - Advanced Fitness Ecosystem",
+  "description": "A comprehensive fitness tracking suite featuring BMI analysis, step counting, meal logging, vitals monitoring, and AI-powered health insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
